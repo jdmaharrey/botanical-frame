@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "width": 1200,
+  "height": 1600,
+  "tests": [
+    {
+      "title": "Yellow Lupine",
+      "source": "https://americanart.si.edu/artwork/yellow-lupine-lupinis-arboreus-26597",
+      "artist": "Mary Vaux Walcott",
+      "path": "plates/317-Floyd-Steinberg.png",
+      "sha256": "b59d7d32accb00fbd05f8d8c0dc6dbcd5f7d9ce33bf7f948a48c14e4a90f992b"
+    },
+    {
+      "title": "Yellow Lupine",
+      "source": "https://americanart.si.edu/artwork/yellow-lupine-lupinis-arboreus-26597",
+      "artist": "Mary Vaux Walcott",
+      "path": "plates/317-Stucki.png",
+      "sha256": "60f270ce0883e2a4027c7aeffe888bec7f7217eac5aa94cb37e5bcb92674d6d7"
+    },
+    {
+      "title": "Flowering Dogwood",
+      "source": "https://americanart.si.edu/artwork/flowering-dogwood-cornus-florida-26013",
+      "artist": "Mary Vaux Walcott",
+      "path": "plates/658-Floyd-Steinberg.png",
+      "sha256": "7ee1b84271980414a86ee7c3288bb51f11f73b9c530b1d66ec419e29a6f16265"
+    },
+    {
+      "title": "Flowering Dogwood",
+      "source": "https://americanart.si.edu/artwork/flowering-dogwood-cornus-florida-26013",
+      "artist": "Mary Vaux Walcott",
+      "path": "plates/658-Stucki.png",
+      "sha256": "55c3c9469ac1e1ae0750e266472f334a25e683867b5f6fd537f8ccf10328087e"
+    },
+    {
+      "title": "Pink Rose with Violet",
+      "source": "https://americanart.si.edu/artwork/pink-rose-violet-26456",
+      "artist": "Mary Vaux Walcott",
+      "path": "plates/805-Floyd-Steinberg.png",
+      "sha256": "04566d96077555c8485ed9bcea239ad56ae3b768a8c4d3a5b095002a935cb2bd"
+    },
+    {
+      "title": "Pink Rose with Violet",
+      "source": "https://americanart.si.edu/artwork/pink-rose-violet-26456",
+      "artist": "Mary Vaux Walcott",
+      "path": "plates/805-Stucki.png",
+      "sha256": "b25cc8d80cd2cc433aec5790db759aa3fa06e70f4cb42f6e9e39d750f40fc3cf"
+    }
+  ]
+}
