@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "format": "rgb3x2",
+  "tests": [
+    {
+      "path": "packed/658-Stucki.bin",
+      "sha256": "8acb9a0829b58defa8067441b9d788d6377c66f1d8526553c90fd34c0c7e1f31"
+    },
+    {
+      "path": "packed/658-Floyd-Steinberg.bin",
+      "sha256": "3d08631e91418649d750f2719f5671b67f9ca59a54350a6be4700fbf56925805"
+    },
+    {
+      "path": "packed/805-Stucki.bin",
+      "sha256": "424ffcb87ea4b7ebad195a234d753135e0c169a143a7e0fa2f764bcd42348195"
+    },
+    {
+      "path": "packed/805-Floyd-Steinberg.bin",
+      "sha256": "a51d1aca1b501fe9f42c999692d332100bc700b16a17bb7d3210ddc5f000a6ea"
+    },
+    {
+      "path": "packed/317-Stucki.bin",
+      "sha256": "1146a91896a322697695b728cb85dc22f7973f77e792ee4a516116182f354b7d"
+    },
+    {
+      "path": "packed/317-Floyd-Steinberg.bin",
+      "sha256": "e789ce09ae606f7f7a9147006421f62802a2f650897a9b4ff755ed2b490c5198"
+    }
+  ],
+  "weeks": []
+}
